@@ -1,0 +1,11 @@
+{
+  "name": "murderboard",
+  "owner": { "name": "acost1a" },
+  "plugins": [
+    {
+      "name": "murderboard",
+      "source": "./",
+      "description": "Adversarial idea teardown for Claude Code. Finds the fatal assumption before you build."
+    }
+  ]
+}

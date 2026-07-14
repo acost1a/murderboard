@@ -1,0 +1,6 @@
+{
+  "name": "murderboard",
+  "version": "1.0.0",
+  "description": "Adversarial idea teardown for Claude Code. Finds the fatal assumption before you build.",
+  "author": { "name": "acost1a" }
+}
